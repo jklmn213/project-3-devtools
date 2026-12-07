@@ -78,7 +78,7 @@ function runDebugWorkflow() {
   var output = document.querySelector('#debug-output');
   var energyBefore = pet_info.energy;
   var exerciseCost = 10;
-  var projectedEnergy = energyBefore + undefined;
+  var projectedEnergy = energyBefore - exerciseCost;
   var status = projectedEnergy >= 0 ? 'enough energy' : 'not enough energy';
   console.log('Debug workflow values:', { energyBefore: energyBefore, exerciseCost: exerciseCost, projectedEnergy: projectedEnergy, status: status });
   output.textContent = 'Projected energy: ' + projectedEnergy + ' (' + status + '). Set a breakpoint on the projectedEnergy line and inspect the variables.';
